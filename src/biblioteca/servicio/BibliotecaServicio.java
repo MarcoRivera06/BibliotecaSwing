@@ -12,7 +12,7 @@ public class BibliotecaServicio {
     public BibliotecaServicio() {
         agregarLibro("9780307474278", "Cien años de soledad", "Gabriel García Márquez");
         agregarLibro("9788420412146", "Don Quijote de la Mancha", "Miguel de Cervantes");
-        agregarLibro("9788478887195", "El principito", "Antoine de Saint-Exupéry");
+        agregarLibro("195133308137", "El principito", "Antoine de Saint-Exupéry");
     }
 
     public Libro agregarLibro(String codigo, String titulo, String autor) {
